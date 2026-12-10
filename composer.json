@@ -1,8 +1,8 @@
 {
     "name": "hryvinskyi/magento2-client-address",
-    "description": "Client address helpers for Magento 2: an anonymiser that keeps only the network part of an IPv4 or IPv6 address.",
+    "description": "Client address for Magento 2: the visitor's address from the one request header the store trusts, and an anonymiser that keeps only the network part of an IPv4 or IPv6 address.",
     "type": "magento2-module",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "license": "MIT",
     "authors": [
         {
@@ -12,7 +12,10 @@
     ],
     "require": {
         "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0",
-        "magento/framework": "*"
+        "magento/framework": "*",
+        "magento/module-backend": "*",
+        "magento/module-config": "*",
+        "magento/module-store": "*"
     },
     "autoload": {
         "files": [

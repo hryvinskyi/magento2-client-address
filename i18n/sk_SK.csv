@@ -1,0 +1,3 @@
+"Visitor Address","Adresa návštevníka"
+"Visitor Address Header","Hlavička s adresou návštevníka"
+"The request header the proxy in front of the store sets to the visitor's address, for example X-Real-IP. Name only a header that proxy always overwrites: a visitor can send any header, and a header the proxy passes on unchanged lets the visitor choose the address. Leave empty to use Magento's own resolution of the address.","Hlavička požiadavky, do ktorej proxy predradená obchodu zapisuje adresu návštevníka, napríklad X-Real-IP. Uveďte iba hlavičku, ktorú táto proxy vždy prepíše: návštevník môže poslať akúkoľvek hlavičku a hlavička, ktorú proxy odovzdá bez zmeny, mu umožní zvoliť si adresu. Nechajte prázdne, ak sa má adresa určiť vlastným mechanizmom Magento."

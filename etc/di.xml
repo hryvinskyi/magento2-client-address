@@ -11,4 +11,7 @@
     <!-- Client addresses kept as their network part only -->
     <preference for="Hryvinskyi\ClientAddress\Api\IpAnonymiserInterface"
                 type="Hryvinskyi\ClientAddress\Model\IpAnonymiser"/>
+    <!-- The visitor's address: the header the store trusts, else Magento's own resolution -->
+    <preference for="Hryvinskyi\ClientAddress\Api\ClientAddressInterface"
+                type="Hryvinskyi\ClientAddress\Model\ClientAddress"/>
 </config>

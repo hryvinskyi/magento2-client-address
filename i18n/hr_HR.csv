@@ -1,0 +1,3 @@
+"Visitor Address","Adresa posjetitelja"
+"Visitor Address Header","Zaglavlje s adresom posjetitelja"
+"The request header the proxy in front of the store sets to the visitor's address, for example X-Real-IP. Name only a header that proxy always overwrites: a visitor can send any header, and a header the proxy passes on unchanged lets the visitor choose the address. Leave empty to use Magento's own resolution of the address.","Zaglavlje zahtjeva u koje proxy ispred trgovine upisuje adresu posjetitelja, na primjer X-Real-IP. Navedite samo zaglavlje koje taj proxy uvijek prepisuje: posjetitelj može poslati bilo koje zaglavlje, a zaglavlje koje proxy prosljeđuje nepromijenjeno omogućuje mu da sam odabere adresu. Ostavite prazno da Magento sam utvrdi adresu."
